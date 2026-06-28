@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Darts Configs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#090909;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+content:"";
+position:fixed;
+width:600px;
+height:600px;
+background:#8b5cf6;
+filter:blur(180px);
+opacity:.25;
+top:-250px;
+left:-150px;
+animation:move1 12s infinite alternate;
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:#6d28d9;
+filter:blur(180px);
+opacity:.2;
+bottom:-200px;
+right:-150px;
+animation:move2 10s infinite alternate;
+z-index:-2;
+}
+
+@keyframes move1{
+to{
+transform:translate(250px,120px);
+}
+}
+
+@keyframes move2{
+to{
+transform:translate(-250px,-150px);
+}
+}
+
+/* Header */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+background:rgba(17,17,17,.75);
+backdrop-filter:blur(20px);
+position:sticky;
+top:0;
+border-bottom:1px solid rgba(255,255,255,.08);
+z-index:1000;
+}
+
+.logo{
+font-size:32px;
+font-weight:800;
+color:#8b5cf6;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:35px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#a855f7;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:80px;
+margin-bottom:20px;
+line-height:1;
+}
+
+.hero span{
+color:#8b5cf6;
+}
+
+.hero p{
+max-width:750px;
+font-size:20px;
+color:#bdbdbd;
+margin-bottom:45px;
+line-height:1.8;
+}
+
+.button{
+padding:16px 45px;
+background:#8b5cf6;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+transition:.3s;
+box-shadow:0 0 30px rgba(139,92,246,.4);
+}
+
+.button:hover{
+transform:translateY(-5px);
+background:#a855f7;
+box-shadow:0 0 40px rgba(139,92,246,.7);
+}
+
+/* Services */
+
+.cards{
+padding:90px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.08);
+padding:35px;
+border-radius:18px;
+transition:.35s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+border-color:#8b5cf6;
+box-shadow:0 20px 45px rgba(139,92,246,.25);
+}
+
+.card h2{
+margin-bottom:15px;
+font-size:25px;
+color:#8b5cf6;
+}
+
+.card p{
+color:#c8c8c8;
+line-height:1.7;
+}
+
+/* Footer */
+
+footer{
+margin-top:80px;
+padding:35px;
+text-align:center;
+background:#111;
+color:#777;
+border-top:1px solid rgba(255,255,255,.08);
+}
+
+@media(max-width:900px){
+
+header{
+flex-direction:column;
+gap:20px;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Darts Configs
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>
+Level Up With <span>Darts Configs</span>
+</h1>
+
+<p>
+Professional gaming configuration guidance, PC optimization advice, and personalized coaching to help you get the most from your setup and improve your gameplay.
+</p>
+
+<a href="#" class="button">
+Join Discord
+</a>
+
+</section>
+
+<section class="cards" id="services">
+
+<div class="card">
+<h2>🎮 Gaming Configs</h2>
+<p>
+Custom settings, sensitivity recommendations, graphics optimization, and personalized configuration advice tailored to your setup.
+</p>
+</div>
+
+<div class="card">
+<h2>⚡ PC Optimization</h2>
+<p>
+Recommendations to improve FPS, reduce latency, optimize Windows settings, and enhance overall gaming performance.
+</p>
+</div>
+
+<div class="card">
+<h2>🏆 Coaching</h2>
+<p>
+One-on-one coaching focused on mechanics, strategy, positioning, communication, and continuous improvement.
+</p>
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Darts Configs. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
